@@ -1,0 +1,19 @@
+{
+  "name": "vedamlab",
+  "version": "1.0.0",
+  "description": "HTML CSS JS lab for Vedam platform",
+  "entry": "index.html",
+  "visibleFiles": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "openFiles": [
+    "index.html"
+  ],
+  "author": "mitthu930pawar"
+
+"tabs": [" index.html", " style.css","script.js"]
+
+
+}
